@@ -207,5 +207,5 @@ to this list. See [LICENSE](LICENSE).
 ---
 
 <p align="center">
-  <sub>Maintained by <a href="https://github.com/Haili321">Haili Yuan</a> · PhD in Graph-Agnostic Clustering @ University of Warwick</sub>
+  <sub>Maintained by <a href="https://github.com/Haili321">Haili Yuan</a> · PhD in Computer Science @ University of Warwick</sub>
 </p>
