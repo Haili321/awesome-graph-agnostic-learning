@@ -1,0 +1,89 @@
+name: "📄 Submit a paper"
+description: Suggest a paper to add to the list
+title: "[Paper] "
+labels: ["paper-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for contributing! Please fill in the fields below. For quick fixes (typos, broken links),
+        feel free to open a PR directly instead.
+
+  - type: input
+    id: title
+    attributes:
+      label: Paper title
+      placeholder: e.g. Beyond Homophily — Reconstructing Structure for Graph-agnostic Clustering
+    validations:
+      required: true
+
+  - type: input
+    id: authors
+    attributes:
+      label: Authors
+      description: First author + et al., or full list if ≤ 3 authors.
+      placeholder: e.g. Pan, Kang
+    validations:
+      required: true
+
+  - type: input
+    id: venue
+    attributes:
+      label: Venue and year
+      placeholder: e.g. ICML 2023
+    validations:
+      required: true
+
+  - type: input
+    id: link
+    attributes:
+      label: Primary link (arxiv / DOI / official page)
+      placeholder: https://arxiv.org/abs/XXXX.XXXXX
+    validations:
+      required: true
+
+  - type: dropdown
+    id: section
+    attributes:
+      label: Proposed section
+      options:
+        - Graph-Agnostic Clustering
+        - Heterophilic Graph Clustering
+        - Deep Graph Clustering
+        - Heterophilic GNNs (Supervised)
+        - Graph Structure Learning & Rewiring
+        - Graph Diffusion & ODEs
+        - Label Propagation & Graph Self-Training
+        - Calibration & Uncertainty on Graphs
+        - Multi-View Clustering
+        - Foundational GNN Primitives
+        - Surveys & Benchmarks
+        - (Suggest a new section)
+    validations:
+      required: true
+
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Why does it belong in this list?
+      description: One or two sentences on how the paper relates to graph-agnostic clustering.
+    validations:
+      required: true
+
+  - type: input
+    id: code
+    attributes:
+      label: Code repository (optional)
+      placeholder: https://github.com/...
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting, please confirm
+      options:
+        - label: The paper is peer-reviewed or a reputable preprint (arXiv, TMLR, JMLR, etc.)
+          required: true
+        - label: The link above resolves to the correct paper (I clicked it)
+          required: true
+        - label: This paper is not already in the list
+          required: true
